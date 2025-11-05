@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About Me & Quiz</title>
+  
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+ <header>
+      <h1 class="my-h1">Adegboye Oluwadarasimi</h1>
+      <p class="my-p">Future Web Developer & Tech Enthusiast</p>
+    </header>
+    <main id="main-content">
+      <h2 class=>About Me</h2>
+      <p class="bio">
+        I am a web developer just starting my journey, with growing skills in
+        building functional and user-friendly websites. I am also a student of
+        Yaba College of Technology, where I continue to sharpen my knowledge and
+        explore opportunities to grow in technology. I’m passionate about
+        learning, problem-solving, and building digital solutions that create
+        impact.
+      </p>
+      <img
+        src="assets/my nice picture.jpg"
+        alt="My profile pics"
+        class="mypics"
+      />
+      <h3>My Goals In Tech</h3>
+        <p>My main ambition is to gain strong expertise in front-end development by mastering HTML, CSS, and JavaScript. I aim to apply my skills in building interactive and user-friendly web interfaces that provide great experiences for users. I also hope to take part in open-source projects to learn from others and grow as a developer. Ultimately, I aspire to join a creative team that designs and develops innovative digital products that make a meaningful impact.</p>
+
+      <div class="fun-fact-area">
+        <button id="funFactBtn" type="button">Show a Fun Fact</button>
+        <p id="funFactDisplay" class="fun-fact"></p>
+      </div>
+    </section>
+
+    <section class="quiz-container">
+      <h2>How Well Do You Know Me?</h2>
+      <p>Answer these questions and see how well you know me!</p>
+
+      <form id="quizForm">
+        <!-- Question 1 -->
+        <div class="question">
+          <label>1. What is my favorite color?</label><br>
+          <input type="radio" name="q1" value="Black"> Black<br>
+          <input type="radio" name="q1" value="Red"> Red<br>
+          <input type="radio" name="q1" value="Green"> Green<br>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+          <label>2. Which city do I live in?</label><br>
+          <input type="radio" name="q2" value="Ibadan"> Ibadan<br>
+          <input type="radio" name="q2" value="Abuja"> Abuja<br>
+          <input type="radio" name="q2" value="Lagos"> Lagos<br>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+          <label>3. What’s my favorite hobby?</label><br>
+          <input type="radio" name="q3" value="Cooking"> Cooking<br>
+          <input type="radio" name="q3" value="Reading"> Reading<br>
+          <input type="radio" name="q3" value="Singing"> Singing<br>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question">
+          <label>4. Which food do I love the most?</label><br>
+          <input type="radio" name="q4" value="alfredo pasta"> Alfredo pasta<br>
+          <input type="radio" name="q4" value="Asun rice"> Asun rice<br>
+          <input type="radio" name="q4" value="Jollof rice"> Jollof rice<br>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question">
+          <label>5. What is my dream career?</label><br>
+          <input type="radio" name="q5" value="Engineer"> Engineer<br>
+          <input type="radio" name="q5" value="Software Developer"> Software Developer<br>
+          <input type="radio" name="q5" value="Doctor"> Doctor<br>
+        </div>
+
+        <button type="button" id="submitQuiz">Submit Quiz</button>
+        <button type="button" id="tryAgain" style="display:none;">Try Again</button>
+      </form>
+
+      <p id="result"></p>
+    </section>
+  </main>
+
+   <footer>
+      <p>Connect with me:</p>
+      <ul>
+        <li>
+          <img src="assets/mail-line.png" alt="Email" />
+          <a href="mailto:Adegboyeshindara@gmail.com"
+            >Adegboyeshindara@gmail.com</a
+          >
+        </li>
+        <li>
+          <img src="assets/linkedin-box-fill.png" alt="linkedin" />
+          <a
+            href="www.linkedin.com/in/darasimi-adegboye-1664032b5"
+            target="_blank"
+            >www.linkedin.com/in/darasimi-adegboye-1664032b5
+          </a>
+        </li>
+      </ul>
+    </footer>
+  <script src="script.js"></script>
+</body>
+</html>
